@@ -1,2 +1,5 @@
-# homebrew-msp430-tools
-A Homebrew repository for libmsp430, libboost-system, and mspdebug
+# A Homebrew repository for libmsp430, libboost-system, and mspdebug
+
+I wanted to do development for my MSP-EXP430FR5994 Texas Instrument microcontroller on Ubuntu ARM64, and I found that there was no easy way to install `libmsp430` without compiling from source. The official source code distributed by Texas Instrument also relies on outdated APIs from previous versions of `libboost`, and, at the same time, Ubuntu on ARM64 also does not package `libboost-system` requiring me to build it from source. Once I compiled `libboost-system` and `libmsp430`, I could not upload my compiled binaries to my board because the version of `mspdebug` that was packaged with Ubuntu 26.04 ARM64 (v0.25) relies on an older version of the `libmsp430` library, causing me to have to rebuild that from source as well. Given this, and cosidering the fact that I had to install the GNU `msp430-elf` toolchain using Homebrew, I figured that I might as well create my own repository to share my build instructions with others as well!
+
+## Currently, this is not implemented. Instructions on how to install will be provided once work has been finished.
