@@ -11,7 +11,7 @@ class LibBoostSystem < Formula
     system "cd boost"
     system "git submodule update --init --recursive --depth 1"
     system "./bootstrap.sh --prefix=#{prefix}"
-    system "./b2 --with-system cxxflags="-std=c++11" stage"
+    system "./b2 --with-system cxxflags=\"-std=c++11\" stage"
     system "./b2 --with-system install"
     
     (lib/"cmake").rmtree
